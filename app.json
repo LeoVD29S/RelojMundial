@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Football Watch",
+    "slug": "reloj",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "reloj",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#080C14"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "display": "standalone",
+      "themeColor": "#080C14",
+      "backgroundColor": "#080C14",
+      "shortName": "Football",
+      "description": "Resultados y estadísticas de fútbol en tu reloj",
+      "lang": "es",
+      "startUrl": "/",
+      "orientation": "portrait",
+      "barStyle": "black-translucent",
+      "name": "Football Watch"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
